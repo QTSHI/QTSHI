@@ -12,6 +12,17 @@ Site: [stone.cv.stoneking.top](https://stone.cv.stoneking.top)
 - Motion fidelity vs. image-quality evaluation in dynamic MRI / 动态 MRI 中运动保真与图像质量的评测
 - Spectral diagnosis and Iso-Proxy-Gain auditing of proxy-guided SR / 代理引导超分辨率的谱诊断与 Iso-Proxy-Gain 审计
 
+## Research code / 研究代码
+
+These repositories are unpublished research code. They are not published papers, and they do not include weights or datasets.
+
+这些仓库是未发表的研究代码，不是已发表论文，也不包含权重或数据。
+
+| Project | What it is |
+| --- | --- |
+| [Spectral Proxy Audit](https://github.com/QTSHI/spectral-proxy-audit) | Pre-fine-tuning frozen spectral diagnosis and Iso-Proxy-Gain auditing of proxy-guided super-resolution. / 代理引导超分的微调前冻结谱诊断与 Iso-Proxy-Gain 审计。 |
+| [RegFlow Cine SR](https://github.com/QTSHI/regflow-cine-sr) | Registration-supervised super-resolution for cardiac cine MRI. / 配准监督的心脏电影磁共振超分辨率。 |
+
 ## Tools
 
 | Project | What it is |
