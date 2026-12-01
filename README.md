@@ -1,23 +1,25 @@
 # QTSHI
 
-这里记录我的个人开发项目与实践笔记，涵盖科研阅读工具、个人资产管理、计算机视觉实验、校园网络与远程服务器工具。
+Quantao Shi (石全涛) is a 2025-entry undergraduate in biomedical engineering at Sun Yat-sen University (Shenzhen). His current work is on super-resolution of cardiac cine and other dynamic MRI: magnitude-domain latent flow matching (MagCineFM), evaluating motion fidelity as distinct from frame-wise image quality, and pre-fine-tuning frozen spectral diagnosis and Iso-Proxy-Gain auditing of proxy-guided super-resolution.
 
-个人网页：[stone.cv.stoneking.top](https://stone.cv.stoneking.top)
+石全涛（Quantao Shi），中山大学（深圳）生物医学工程学院 2025 级本科生。目前主要研究心脏电影磁共振及其他动态 MRI 的超分辨率，包括幅度域潜空间流匹配（MagCineFM）、将运动保真与逐帧图像质量加以区分的评测，以及代理引导超分辨率的微调前冻结谱诊断与 Iso-Proxy-Gain 审计。
 
-## 项目导航
+Site: [stone.cv.stoneking.top](https://stone.cv.stoneking.top)
 
-| 项目 | 在做什么 | 从哪里开始 |
-| --- | --- | --- |
-| [Paper Reader](https://github.com/QTSHI/Paper-Reader) | Zotero 论文阅读插件，结合 PDF 解析、结构化笔记与 AI 辅助阅读 | [使用与构建说明](https://github.com/QTSHI/Paper-Reader#readme) |
-| [Stone Wealth](https://github.com/QTSHI/Asset-Maneger) | 家庭资产与财务中心，支持多币种估值与需本人确认的 Agent 协作 | [功能与本地运行](https://github.com/QTSHI/Asset-Maneger#readme) |
-| [Intranet Server Access](https://github.com/QTSHI/intranet-server-access) | 通过反向 SSH 隧道在浏览器中使用内网 Linux 服务器的终端、文件与代码编辑器 | [部署与使用说明](https://github.com/QTSHI/intranet-server-access#readme) |
-| [SYSU Shenzhen Campus Router](https://github.com/QTSHI/sysu-shenzhen-campus-router) | 深圳校区宿舍网接入实践、原厂路由器认证服务与诊断工具 | [接入过程与工具](https://github.com/QTSHI/sysu-shenzhen-campus-router#readme) |
-| [Cat–Dog Classifier](https://github.com/QTSHI/cat-dog-classifier) | 猫狗图像分类实验，包含数据预处理、模型与实验记录 | [实验流程](https://github.com/QTSHI/cat-dog-classifier#readme) |
+## Research / 在研方向
 
-## 我关注的事情
+- Cardiac cine MRI super-resolution and temporal consistency / 心脏 cine MRI 超分辨率与时序一致性
+- Motion fidelity vs. image-quality evaluation in dynamic MRI / 动态 MRI 中运动保真与图像质量的评测
+- Spectral diagnosis and Iso-Proxy-Gain auditing of proxy-guided SR / 代理引导超分辨率的谱诊断与 Iso-Proxy-Gain 审计
 
-- 把具体需求做成能在本地使用的工具。
-- 用实验、代码和文档记录实现过程与适用边界。
-- 让项目的安装、使用和验证路径更清楚。
+## Tools
 
-各项目的当前状态、运行条件和限制见仓库 README。项目问题或改进建议，欢迎在对应仓库提交 Issue。
+| Project | What it is |
+| --- | --- |
+| [Paper Reader](https://github.com/QTSHI/Paper-Reader) | Zotero plugin for reading papers (especially medical imaging): PDF parsing, structured notes, and AI-assisted reading. |
+| [Stone Wealth](https://github.com/QTSHI/Asset-Maneger) | Household assets and multi-currency valuation, with agent actions that require a human confirm. |
+| [Intranet Server Access](https://github.com/QTSHI/intranet-server-access) | Use an internal Linux server's terminal, files, and editor in the browser through a reverse SSH tunnel. |
+| [SYSU Shenzhen Campus Router](https://github.com/QTSHI/sysu-shenzhen-campus-router) | Dorm-network access on SYSU's Shenzhen campus, including RD03v2 vendor authentication and protocol-header diagnostics. |
+| [Cat–Dog Classifier](https://github.com/QTSHI/cat-dog-classifier) | Image-classification experiment from handwritten NumPy backprop to PyTorch, with run logs and error analysis. |
+
+Setup, limits, and current status are in each repository's README.
